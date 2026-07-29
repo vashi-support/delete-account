@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Delete Account - Pick Me A Fit</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&display=swap');
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Raleway', sans-serif;
+      background-color: #FFF8F2;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .card {
+      background: #FFFFFF;
+      max-width: 560px;
+      width: 100%;
+      border-radius: 24px;
+      padding: 40px 36px;
+      box-shadow: 0 8px 32px rgba(232, 132, 90, 0.1);
+      border: 1px solid #FFCBA430;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: -60px;
+      left: -60px;
+      width: 200px;
+      height: 200px;
+      background: #FFCBA4;
+      opacity: 0.15;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .logo-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #E8845A20;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+    }
+
+    .logo-text {
+      font-weight: 700;
+      font-size: 18px;
+      color: #3D1F0D;
+      letter-spacing: -0.3px;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #3D1F0D;
+      margin-bottom: 6px;
+      font-style: italic;
+    }
+
+    .subtitle {
+      font-size: 13px;
+      color: #8B5E3C;
+      margin-bottom: 28px;
+      font-weight: 500;
+    }
+
+    .divider {
+      height: 1px;
+      background: #FFCBA450;
+      margin-bottom: 24px;
+    }
+
+    .option {
+      background: #FFF8F2;
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+      border: 1px solid #FFE4D130;
+    }
+
+    .option-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #E8845A;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    ol, ul {
+      padding-left: 20px;
+    }
+
+    li {
+      font-size: 14px;
+      color: #3D1F0D;
+      font-weight: 500;
+      margin-bottom: 8px;
+      line-height: 1.5;
+    }
+
+    a {
+      color: #E8845A;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    .deleted-section {
+      margin-top: 24px;
+    }
+
+    .deleted-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #3D1F0D;
+      margin-bottom: 12px;
+    }
+
+    .deleted-section ul li::marker {
+      color: #E8845A;
+    }
+
+    .footer-note {
+      margin-top: 20px;
+      font-size: 12px;
+      color: #8B5E3C;
+      text-align: center;
+      font-weight: 500;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">
+      <div class="logo-icon">✦</div>
+      <span class="logo-text">Pick me a fit</span>
+    </div>
+
+    <h1>Delete Your Account ✦</h1>
+    <p class="subtitle">We're sad to see you go. Here's how you can delete your account.</p>
+
+    <div class="divider"></div>
+
+    <div class="option">
+      <div class="option-title">Option 1 — From the App</div>
+      <ol>
+        <li>Open Pick Me A Fit app</li>
+        <li>Tap on your Profile Picture</li>
+        <li>Tap "Delete Account"</li>
+        <li>Tap "YES, DELETE FOREVER" to confirm</li>
+      </ol>
+    </div>
+
+    <div class="option">
+      <div class="option-title">Option 2 — Email Us</div>
+      <p style="font-size:14px; color:#3D1F0D; font-weight:500; line-height:1.6;">
+        Send an email to <a href="mailto:vasi.support@gmail.com">vasi.support@gmail.com</a>
+        with subject <strong>"Delete My Account"</strong>
+      </p>
+    </div>
+
+    <div class="deleted-section">
+      <div class="deleted-title">What gets deleted:</div>
+      <ul>
+        <li>Your account and profile</li>
+        <li>All wardrobe items</li>
+        <li>All planned outfits</li>
+        <li>All associated images</li>
+      </ul>
+    </div>
+
+    <p class="footer-note">All data will be permanently deleted and cannot be recovered.</p>
+  </div>
+</body>
+</html>
